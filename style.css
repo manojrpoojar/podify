@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-size: cover;
+}
+
+
+.gradient-bg{
+    background: linear-gradient(240deg, #16F98A, #05220B, #134338);
+    color: white;
+}
+
+.dark-bg{
+    background: linear-gradient(to bottom right, #E57A44, #251351);
+    color: rgb(17, 17, 17);
+}
+.container{
+    text-align: center;
+    max-width: 400px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.center-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+.container h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+.logo-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 21px;
+}
+.logo-title img{
+width: 38px;
+height: 40px;
+}
+
+.container h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.container p{
+    margin-bottom: 20px;
+    color: #ddd;
+}
+.container button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background: white;
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: o.3s;
+}
+.container button:hover {
+    background: linear-gradient(220deg, #414288, #B0DB43);
+    color: white;
+}
+.signup-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 50px 20px;
+}
+.signup-container h2 {
+    margin-bottom: 10px;
+    font-size: 34px;
+}
+.signup-container p {
+    margin-bottom: 20px;
+    color: #6cd48d;
+}
+.social-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.social-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.google {
+    background: #fbf4f6;
+    color: rgb(14, 1, 1);
+}
+.github {
+    background: #e6dede;
+    color: black;
+}
+.divider {
+    text-align: center;
+    margin: 15px 0;
+    color: #666;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.form-group {
+    display: flex;
+    gap: 10px;
+}
+input {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+}
+.primary-btn {
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    transition: 0.3s;
+}
+.primary-btn:hover {
+    background: #ddd;
+}
+.footer-text {
+    margin-top: 20px;
+    color: #aaa;
+}
+.footer-text a {
+    color: #fff;
+    text-decoration: underline;
+}

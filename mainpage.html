@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+     <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+     <title>signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="Welcome"></h1>
+    <script>
+        const firstname = 
+        localStorage.getItem("firstname");
+        const gmail = localStorage.getItem("gmail");
+        if (firstname){
+            document.getElementById("Welcome").textContent = "Welcome" + firstname + "HOOOOo";
+        }
+        else{
+            document.getElementById("Welcome").textContent = "Welcome to the app";
+        }
+    </script>
+</body>
+</html>

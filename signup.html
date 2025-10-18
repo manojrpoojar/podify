@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-bg">
+  <div class="signup-container">
+    <h2>Signup your account</h2>
+    <p>Enter your personal data to create your account.</p>
+
+    <div class="social-buttons">
+      <button class="google">Google</button>
+      <button class="github">Github</button>
+    </div>
+
+    <p class="divider">Or</p>
+
+    <!-- ✅ Removed return keyword here -->
+    <form id="signupForm">
+      <div class="form-group">
+        <input type="text" id="FirstName" placeholder="First Name" required>  
+        <input type="text" id="LastName" placeholder="Last Name" required>
+      </div>
+
+      <input type="email" id="gmail" placeholder="Email (must be Gmail)" required>
+      <input type="password" id="password" placeholder="Password" minlength="8" required>
+      <button type="submit">Sign Up</button>
+
+      <p id="error" style="color:red;"></p>
+    </form>
+
+    <p class="footer-text">Already have an account? <a href="index.html">Log In</a></p>
+  </div>
+
+  <script>
+    document.getElementById("signupForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // ✅ Prevent form reload
+
+      const firstname = document.getElementById("FirstName").value.trim();
+      const lastname = document.getElementById("LastName").value.trim();
+      const gmail = document.getElementById("gmail").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const errorElement = document.getElementById("error");
+
+      // ✅ Clear old error
+      errorElement.textContent = "";
+
+      if (!gmail.endsWith("@gmail.com")) {
+        errorElement.textContent = "Email must be a Gmail address!";
+        return;
+      }
+
+      if (password.length < 8) {
+        errorElement.textContent = "Password must be at least 8 characters!";
+        return;
+      }
+
+      if (firstname && lastname && gmail && password) {
+        localStorage.setItem("firstname", firstname);
+        localStorage.setItem("lastname", lastname);
+        localStorage.setItem("gmail", gmail);
+        localStorage.setItem("password", password);
+
+        alert("Signup successful!");
+        window.location.href = "mainpage.html"; // ✅ Redirect now works
+      } else {
+        errorElement.textContent = "Please fill in all details correctly.";
+      }
+    });
+  </script>
+</body>
+</html>
